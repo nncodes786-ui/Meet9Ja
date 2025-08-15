@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Meet9ja Pink Theme */
+    --background: 330 30% 98%;
+    --foreground: 240 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 10%;
+
+    --primary: 327 73% 58%; /* Pink primary */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 330 25% 90%;
+    --secondary-foreground: 240 10% 20%;
+
+    --muted: 330 15% 95%;
+    --muted-foreground: 240 5% 50%;
+
+    --accent: 320 65% 85%;
+    --accent-foreground: 240 10% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 330 20% 90%;
+    --input: 330 20% 95%;
+    --ring: 327 73% 58%;
+
+    /* Dating app specific colors */
+    --gradient-primary: linear-gradient(135deg, hsl(327 73% 58%), hsl(310 75% 65%));
+    --gradient-bg: linear-gradient(180deg, hsl(330 30% 98%), hsl(320 35% 95%));
+    --heart-color: 327 73% 58%;
+    --match-color: 142 76% 36%;
+    --pass-color: 0 84% 60%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme for Meet9ja */
+    --background: 240 10% 8%;
+    --foreground: 330 30% 95%;
+
+    --card: 240 10% 12%;
+    --card-foreground: 330 30% 95%;
+
+    --popover: 240 10% 12%;
+    --popover-foreground: 330 30% 95%;
+
+    --primary: 327 73% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 8% 18%;
+    --secondary-foreground: 330 30% 90%;
+
+    --muted: 240 8% 15%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 240 8% 18%;
+    --accent-foreground: 330 30% 90%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 8% 18%;
+    --input: 240 8% 18%;
+    --ring: 327 73% 58%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(327 73% 58%), hsl(310 75% 65%));
+    --gradient-bg: linear-gradient(180deg, hsl(240 10% 8%), hsl(240 12% 12%));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
